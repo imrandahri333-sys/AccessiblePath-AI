@@ -1,0 +1,6 @@
+{
+    "0": "blocked_path",
+    "1": "broken_path",
+    "2": "clear_path",
+    "3": "waterlogged_path"
+}
