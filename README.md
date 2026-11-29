@@ -1,3 +1,10 @@
+# AccessiblePath AI
+
+## 🌐 Live Demo
+
+🚀 Try the application here:
+
+[**Open AccessiblePath AI Web Application**](https://accessiblepath-ai.streamlit.app/)
 # AccessiblePath AI — Web Application
 
 A responsive Streamlit web application for four-class path-condition image classification using the project's trained MobileNetV2 model.
